@@ -93,4 +93,10 @@ flowchart TD
 
 ### Docker Container Running
 <!-- Add Docker Desktop screenshot here -->
-```
+```## Project Screenshots
+
+### FastAPI Swagger UI
+![FastAPI Swagger UI](screenshots/fastapi-swagger-ui.png)
+
+### Docker Container Running
+![Docker Container Running](screenshots/docker-container-running.png)
