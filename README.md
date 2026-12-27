@@ -68,3 +68,29 @@ docker rm python-api-container
 - Create and use Dockerfiles.
 - Configure container port mapping.
 - Run and troubleshoot containerized applications.
+
+## Architecture
+
+The following diagram illustrates how the client communicates with the containerized FastAPI application.
+
+```mermaid
+flowchart TD
+    A["Client / Web Browser"] -->|"HTTP :8000"| B["Docker Host Port 8000"]
+    B -->|"Port Mapping 8000:8000"| C["Docker Container"]
+    C --> D["Uvicorn Server"]
+    D --> E["FastAPI Application"]
+    E --> F["REST API Endpoints"]
+    F --> G["JSON Response"]
+
+    H["Dockerfile"] -->|"Builds"| I["Docker Image"]
+    I -->|"Runs as"| C
+```
+
+## Project Screenshots
+
+### FastAPI Swagger Documentation
+<!-- Add Swagger screenshot here -->
+
+### Docker Container Running
+<!-- Add Docker Desktop screenshot here -->
+```
